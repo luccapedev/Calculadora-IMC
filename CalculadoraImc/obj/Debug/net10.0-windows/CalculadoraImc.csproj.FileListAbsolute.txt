@@ -1,0 +1,15 @@
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\bin\Debug\net10.0-windows\CalculadoraImc.exe
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\bin\Debug\net10.0-windows\CalculadoraImc.deps.json
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\bin\Debug\net10.0-windows\CalculadoraImc.runtimeconfig.json
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\bin\Debug\net10.0-windows\CalculadoraImc.dll
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\bin\Debug\net10.0-windows\CalculadoraImc.pdb
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.AssemblyInfoInputs.cache
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.AssemblyInfo.cs
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.csproj.CoreCompileInputs.cache
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.sourcelink.json
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.dll
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\refint\CalculadoraImc.dll
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.pdb
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\CalculadoraImc.genruntimeconfig.cache
+C:\Users\lppsilva\Desktop\personal\csharp\Calculadora-IMC\CalculadoraImc\obj\Debug\net10.0-windows\ref\CalculadoraImc.dll

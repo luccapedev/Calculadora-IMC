@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\lppsilva\\Desktop\\personal\\csharp\\HelloWorld\\Calculadora.csproj",
+      "projectUniqueName": "C:\\Users\\lppsilva\\Desktop\\personal\\csharp\\Calculadora-IMC\\Calculadora.csproj",
       "projectName": "Calculadora",
-      "projectPath": "c:\\Users\\lppsilva\\Desktop\\personal\\csharp\\HelloWorld\\Calculadora.csproj",
+      "projectPath": "C:\\Users\\lppsilva\\Desktop\\personal\\csharp\\Calculadora-IMC\\Calculadora.csproj",
       "packagesPath": "C:\\Users\\lppsilva\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\lppsilva\\Desktop\\personal\\csharp\\HelloWorld\\obj\\",
+      "outputPath": "C:\\Users\\lppsilva\\Desktop\\personal\\csharp\\Calculadora-IMC\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\lppsilva\\AppData\\Roaming\\NuGet\\NuGet.Config"
